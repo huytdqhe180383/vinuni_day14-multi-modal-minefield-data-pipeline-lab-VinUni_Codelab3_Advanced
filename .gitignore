@@ -1,1 +1,7 @@
 .venv/
+.env
+.env.local
+.env.*.local
+__pycache__/
+*.pyc
+processed_knowledge_base.json
